@@ -1,0 +1,145 @@
+/* NexusCorp Team Wall — stylesheet */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Arial, sans-serif; }
+
+body { background: #0f1420; color: #dfe6f0; }
+
+header {
+  background: #131b2e;
+  padding: 16px 40px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-bottom: 1px solid #223;
+}
+
+.logo { color: #4da3ff; font-size: 20px; font-weight: 800; letter-spacing: 1px; }
+.tagline { color: #6f7f9e; font-size: 13px; flex: 1; }
+nav a { color: #8896b3; text-decoration: none; margin-left: 18px; font-size: 13px; }
+nav a:hover { color: #dfe6f0; }
+
+.container { max-width: 760px; margin: 28px auto; padding: 0 24px; }
+
+.live-box {
+  background: #16203a;
+  border: 1px solid #26355a;
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin-bottom: 22px;
+}
+
+.live-title {
+  color: #ff8a5c;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  background: #ff5c5c;
+  border-radius: 50%;
+  display: inline-block;
+  animation: pulse 1.6s infinite;
+}
+
+@keyframes pulse { 0% { opacity: 1; } 50% { opacity: 0.3; } 100% { opacity: 1; } }
+
+.ticker-row { display: flex; gap: 10px; padding: 4px 0; font-size: 13px; }
+.ticker-name { color: #4da3ff; font-weight: 700; min-width: 110px; }
+.ticker-text { color: #aebbd4; }
+
+.post-box {
+  background: #16203a;
+  border: 1px solid #26355a;
+  border-radius: 6px;
+  padding: 18px 20px;
+  margin-bottom: 26px;
+}
+
+.post-box h2, .wall-heading { font-size: 16px; margin-bottom: 12px; color: #dfe6f0; }
+.wall-heading { margin-top: 4px; }
+
+.field {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+  border: 1px solid #2a3a5c;
+  border-radius: 4px;
+  background: #1a2338;
+  color: #dfe6f0;
+  font-size: 14px;
+  outline: none;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.post-btn {
+  padding: 9px 22px;
+  border: none;
+  border-radius: 4px;
+  background: #4da3ff;
+  color: #0f1420;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.note { color: #5b6b8c; font-size: 12px; margin-top: 10px; }
+
+.wall { display: flex; flex-direction: column; gap: 12px; }
+
+.comment {
+  background: #16203a;
+  border: 1px solid #26355a;
+  border-radius: 6px;
+  padding: 14px 16px;
+  display: flex;
+  gap: 14px;
+}
+
+.avatar {
+  width: 38px;
+  height: 38px;
+  background: #1e2b4d;
+  border-radius: 50%;
+  color: #4da3ff;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.cname { color: #4da3ff; font-weight: 700; font-size: 14px; margin-bottom: 4px; }
+.ctext { color: #aebbd4; font-size: 14px; line-height: 1.5; }
+
+footer { text-align: center; color: #5b6b8c; font-size: 12px; padding: 26px; }
+
+.waf-body {
+  background: #101418;
+  color: #cfd8e3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.waf-box {
+  max-width: 560px;
+  background: #171e26;
+  border: 1px solid #2a3644;
+  border-radius: 8px;
+  padding: 34px 40px;
+}
+
+.waf-box h1 { color: #ff6b6b; font-size: 22px; margin-bottom: 14px; }
+.waf-box code { background: #0d1117; padding: 2px 7px; border-radius: 4px; color: #ffb347; }
+.waf-box p { font-size: 14px; line-height: 1.7; color: #8fa0b5; }
+
+.error-body { background: #101418; color: #8fa0b5; padding: 60px; font-size: 15px; }
+.error-body h1 { color: #4da3ff; margin-bottom: 12px; }
